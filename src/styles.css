@@ -195,3 +195,68 @@ header h1{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:27px;fo
 .authBrandSeal .sealOrbit{display:none}
 .brand{align-items:center}
 @media(max-width:900px){.fcMonogramSidebar{width:42px;height:42px;flex-basis:42px;font-size:25px}}
+
+
+/* Standard workspaces: expert desk and operations control room */
+.fcModule{display:grid;gap:20px}
+.fcExpertForm{display:grid;grid-template-columns:1fr 1fr;gap:15px;padding:22px;border:1px solid #dfe8dd;border-radius:13px;background:#fff}
+.fcExpertForm label,.fcReplyForm label{display:grid;gap:7px;color:#345541;font-size:12px;font-weight:700}
+.fcExpertForm input,.fcExpertForm select,.fcExpertForm textarea,.fcReplyForm textarea{width:100%;padding:12px 13px;border:1px solid #dce5da;border-radius:8px;background:#fbfcfa;color:#234432;font:inherit;font-size:13px;outline:none}
+.fcExpertForm textarea,.fcReplyForm textarea{resize:vertical;line-height:1.5}
+.fcExpertForm input:focus,.fcExpertForm select:focus,.fcExpertForm textarea:focus,.fcReplyForm textarea:focus{border-color:#77967a;box-shadow:0 0 0 3px #315d4215}
+.fcExpertQuestion{grid-column:1/-1}
+.fcFormActions{grid-column:1/-1;display:flex;align-items:center;gap:13px}
+.fcFormActions button,.fcRequestActions button{border:1px solid #1b5138;border-radius:8px;padding:10px 14px;background:#1b5138;color:#fff;font-size:11px;font-weight:700;cursor:pointer}
+.fcFormActions button:disabled{opacity:.6;cursor:wait}
+.fcFormActions span{font-size:10px;color:#8b988c}
+.fcToolbar{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #e6ece4;color:#68786f;font-size:12px}
+.fcToolbar>div{margin-right:auto}
+.fcToolbar strong{color:#234832;font-size:17px}
+.fcToolbar select{padding:8px 10px;border:1px solid #dce5da;border-radius:7px;background:#fff;color:#355541;font-size:11px}
+.fcQuietButton{border:1px solid #dce5da!important;background:#fff!important;color:#41644a!important}
+.fcRequestList{display:grid;gap:12px}
+.fcRequestCard{padding:20px 22px;border:1px solid #e2e9e0;border-radius:12px;background:#fff}
+.fcRequestTop{display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.fcTopic,.fcExpertResponse small{color:#967b3e;font-size:9px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+.fcRequestTop h3{margin:8px 0 0;color:#234432;font-size:15px;line-height:1.5;font-weight:650}
+.fcStatus{display:inline-flex;align-items:center;white-space:nowrap;padding:5px 8px;border-radius:5px;background:#edf2eb;color:#496b50;font-size:9px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.fcStatus-open,.fcStatus-in_review{background:#f5f0df;color:#8b7133}
+.fcStatus-answered{background:#e9f3eb;color:#376849}
+.fcStatus-closed{background:#eef0ee;color:#77827a}
+.fcRequestMeta{display:flex;gap:14px;align-items:center;margin-top:13px;color:#8a978c;font-size:10px}
+.fcUrgency{font-size:9px;font-weight:750;text-transform:uppercase}
+.fcUrgency-urgent,.fcUrgency-high{color:#a04f3f}
+.fcExpertResponse{margin-top:16px;padding:15px;border-left:3px solid #b99b55;border-radius:0 8px 8px 0;background:#f7f8f3}
+.fcExpertResponse p{margin:8px 0;color:#355541;font-size:12px;line-height:1.65;white-space:pre-wrap}
+.fcExpertResponse span{color:#8a978c;font-size:9px}
+.fcRequestActions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+.fcRequestActions button{padding:8px 11px}
+.fcReplyForm{display:grid;gap:10px;margin-top:15px;padding-top:15px;border-top:1px solid #e8ede6}
+.fcReplyForm .fcFormActions{margin-top:2px}
+.fcOpsMetrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.fcOpsMetrics>button{display:grid;gap:8px;justify-items:start;padding:18px;border:1px solid #e1e9df;border-radius:12px;background:#fff;text-align:left;cursor:pointer;transition:border-color .15s,transform .15s}
+.fcOpsMetrics>button:hover{border-color:#9fb89f;transform:translateY(-2px)}
+.fcOpsMetrics span{color:#6e7f72;font-size:11px;font-weight:650}
+.fcOpsMetrics strong{color:#1b432f;font-size:29px;line-height:1;font-variant-numeric:tabular-nums}
+.fcOpsMetrics small{color:#8c9a8e;font-size:9px}
+.fcOpsGrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fcOpsPanel{min-width:0;padding:20px;border:1px solid #e1e9df;border-radius:13px;background:#fff}
+.fcOpsHead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;margin-bottom:14px}
+.fcOpsHead small{color:#987d43;font-size:9px;font-weight:800;letter-spacing:.13em}
+.fcOpsHead h3{margin:5px 0 0;color:#214430;font-size:15px}
+.fcOpsHead button{border:0;background:transparent;color:#41664a;font-size:10px;font-weight:750;cursor:pointer;white-space:nowrap}
+.fcOpsRows{display:grid}
+.fcOpsRows>div{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:5px 9px;padding:11px 0;border-top:1px solid #edf0eb}
+.fcOpsRows>div:first-child{border-top:0}
+.fcOpsRows .fcStatus{grid-row:span 2;font-size:8px}
+.fcOpsRows strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#355441;font-size:11px}
+.fcOpsRows small{color:#89968b;font-size:9px}
+.fcOpsEmpty{padding:12px 0;color:#8a978c;font-size:11px}
+.fcOpsFollow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.fcOpsFollow>div{display:grid;gap:4px;padding:12px;border-radius:8px;background:#f6f8f4}
+.fcOpsFollow strong{color:#244a34;font-size:24px}
+.fcOpsFollow span{color:#7d8b7f;font-size:9px}
+.fcOpsCompact{padding:9px 0;border-top:1px solid #edf0eb;color:#506b56;font-size:10px}
+.fcOpsCompact span{float:right;color:#8a978c}
+@media(max-width:850px){.fcOpsGrid{grid-template-columns:1fr}.fcOpsMetrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.fcExpertForm{grid-template-columns:1fr;padding:16px}.fcExpertQuestion,.fcFormActions{grid-column:1}.fcRequestCard{padding:16px}.fcRequestTop{display:grid;gap:10px}.fcRequestMeta{align-items:flex-start;flex-direction:column;gap:5px}.fcToolbar{flex-wrap:wrap}.fcOpsMetrics{gap:8px}.fcOpsMetrics>button{padding:14px}.fcOpsMetrics strong{font-size:25px}.fcOpsPanel{padding:16px}.fcOpsHead{align-items:flex-start;flex-direction:column}}
