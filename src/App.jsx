@@ -109,10 +109,10 @@ function Operations({orgId,onNavigate}){
  ]);const labels=["production","harvests","inquiries","orders","deliveries","payments"];const next={loading:false};results.forEach((r,i)=>{next[labels[i]]=r.data||[];if(r.error)next.error=(next.error?next.error+" · ":"")+labels[i]+": "+r.error.message});setData(next);if(next.error)setError(next.error)}
  useEffect(()=>{load()},[orgId]);
  const activeOrders=data.orders.filter(x=>!["completed","cancelled"].includes((x.status||"").toLowerCase()));
- const openInquiries=data.inquiries.filter(x=>["new","pending","reviewing"].includes((x.status||"").toLowerCase()));
+ const openInquiries=data.inquiries.filter(x=>(x.status||"").toLowerCase()==="new");
  const upcoming=data.harvests.filter(x=>x.expected_harvest_date&&new Date(x.expected_harvest_date+"T23:59:59")>=new Date()).slice(0,5);
  const pendingDeliveries=data.deliveries.filter(x=>!["delivered","completed","cancelled"].includes((x.status||"").toLowerCase()));
- const pendingPayments=data.payments.filter(x=>!["paid","completed","confirmed"].includes((x.status||"").toLowerCase()));
+ const pendingPayments=data.payments.filter(x=>(x.status||"").toLowerCase()==="recorded");
  const cards=[["Production cycles",data.production.length,"Production"],["Upcoming harvests",upcoming.length,"Harvests"],["Open inquiries",openInquiries.length,"Marketplace inquiries"],["Orders in progress",activeOrders.length,"Orders"],["Deliveries pending",pendingDeliveries.length,"Fulfillment"],["Payments to reconcile",pendingPayments.length,"Fulfillment"]];
  return <section className="workspace fcModule">
   <div className="sectionHead"><div><small>OPERATIONS CONTROL ROOM</small><h2>Operations</h2><p>A live view of work moving through production, harvest, sales and fulfillment.</p></div><button onClick={load}>Refresh operations</button></div>
