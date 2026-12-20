@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+<title id="title">Farmers Connect emblem</title><desc id="desc">A refined agricultural emblem with a growing leaf, cultivated field lines and the letters FC.</desc>
+<circle cx="120" cy="120" r="111" fill="#123b2a" stroke="#c7a85b" stroke-width="5"/>
+<circle cx="120" cy="120" r="99" fill="none" stroke="#d8c27e" stroke-opacity=".55" stroke-width="1.5"/>
+<path d="M120 35c-19 17-25 34-15 49 8 11 21 14 33 7 13-8 15-24 4-39-6-8-13-13-22-17Z" fill="#c9b36d"/>
+<path d="M119 83c-2-16 3-29 16-42" fill="none" stroke="#123b2a" stroke-width="3" stroke-linecap="round"/>
+<text x="120" y="145" text-anchor="middle" font-family="Georgia,serif" font-size="57" font-weight="700" letter-spacing="-4" fill="#f7f5e9">FC</text>
+<path d="M57 166c21-10 42-10 63 0s42 10 63 0M66 181c18-7 36-7 54 0s36 7 54 0M81 195c13-4 26-4 39 0s26 4 39 0" fill="none" stroke="#c9b36d" stroke-width="4" stroke-linecap="round"/>
+<path d="M120 151v42" stroke="#c9b36d" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+</svg>
