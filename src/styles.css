@@ -81,3 +81,23 @@ header h1{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:27px;fo
 .authMobileBrand{display:none}
 @media(max-width:760px){.authPage{padding:16px;min-height:100svh}.authShell{grid-template-columns:1fr;min-height:0;max-width:500px;border-radius:18px}.authVisual{display:none}.authFormPanel{padding:30px 25px}.authMobileBrand{display:flex;align-items:center;gap:10px;margin-bottom:34px;color:#17382b;font-weight:750;font-size:16px}.authMobileBrand img{width:42px;height:42px;object-fit:contain}.authMobileBrand small{display:block;margin-top:2px;color:#9a7a34;font-size:9px;letter-spacing:.12em;text-transform:uppercase}.authIntro{margin-bottom:25px}.authIntro h1{font-size:31px}.authSecurity{margin-top:27px}}
 @media(max-width:380px){.authFormPanel{padding:25px 19px}.authIntro h1{font-size:28px}}
+
+
+/* Refined Farmers Connect sign-in identity panel */
+.authVisual{background:radial-gradient(ellipse at 50% 38%,#28563e 0%,#173f2e 48%,#102f23 100%);isolation:isolate}
+.authVisual:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.16;background-image:linear-gradient(90deg,#ffffff12 1px,transparent 1px),linear-gradient(#ffffff12 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 82%)}
+.authVisual:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #d9bb6930;border-radius:50%;left:50%;top:43%;transform:translate(-50%,-50%);box-shadow:0 0 0 28px #d9bb6909,0 0 0 58px #d9bb6907;z-index:-1}
+.authVisualTop{display:flex;flex:1;flex-direction:column;align-items:center;justify-content:center;gap:34px;text-align:center}
+.authBrandSeal{position:relative;width:190px;height:190px;display:grid;place-items:center}
+.authBrandSeal .sealOrbit{position:absolute;inset:0;border:1px solid #d9bb69a6;border-radius:50%;box-shadow:0 0 0 9px #d9bb6910,0 0 0 18px #d9bb6909}
+.authBrandSeal .sealOrbit:before,.authBrandSeal .sealOrbit:after{content:"";position:absolute;border-radius:50%;border:1px solid #d9bb6940;inset:12px}
+.authBrandSeal .sealOrbit:after{inset:-9px;border-color:#ffffff24}
+.authBrandSeal img{width:142px;height:142px;object-fit:contain;border-radius:50%;background:#fff;padding:5px;box-shadow:0 15px 42px #071c1266}
+.authBrandName>span{display:block;color:#dfc987;font-size:9px;font-weight:750;letter-spacing:.24em}
+.authBrandName strong{display:block;margin:15px 0 13px;color:#fff;font-size:clamp(42px,5vw,58px);line-height:.98;letter-spacing:-.055em;font-weight:650}
+.authBrandName i{display:block;width:42px;height:2px;margin:0 auto 14px;background:#d9bb69}
+.authBrandName p{margin:0;color:#d4e0d7;font-size:13px;letter-spacing:.015em}
+.authVisualFooter{justify-content:center;gap:14px;min-height:35px;color:#c5d4c9;font-size:10px;letter-spacing:.04em}
+.authVisualFooter .endorsement{color:#e5cd8d;font-size:10px;font-weight:750;letter-spacing:.14em;text-transform:uppercase}
+.authVisualFooter .footerRule{height:18px;width:1px;background:#d9bb6966}
+@media(max-width:760px){.authVisual{display:none}}
