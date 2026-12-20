@@ -260,3 +260,17 @@ header h1{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:27px;fo
 .fcOpsCompact span{float:right;color:#8a978c}
 @media(max-width:850px){.fcOpsGrid{grid-template-columns:1fr}.fcOpsMetrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.fcExpertForm{grid-template-columns:1fr;padding:16px}.fcExpertQuestion,.fcFormActions{grid-column:1}.fcRequestCard{padding:16px}.fcRequestTop{display:grid;gap:10px}.fcRequestMeta{align-items:flex-start;flex-direction:column;gap:5px}.fcToolbar{flex-wrap:wrap}.fcOpsMetrics{gap:8px}.fcOpsMetrics>button{padding:14px}.fcOpsMetrics strong{font-size:25px}.fcOpsPanel{padding:16px}.fcOpsHead{align-items:flex-start;flex-direction:column}}
+
+.fcSearch{min-width:180px;flex:1;padding:9px 11px;border:1px solid #dce5da;border-radius:7px;background:#fff;color:#355541;font-size:11px}
+.fcSearch:focus{outline:none;border-color:#77967a;box-shadow:0 0 0 3px #315d4215}
+.fcModalBackdrop{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:20px;background:#0d2119a8;backdrop-filter:blur(3px)}
+.fcModal{width:min(480px,100%);max-height:min(90vh,760px);overflow:auto;padding:23px;border:1px solid #dce5da;border-radius:15px;background:#fff;box-shadow:0 25px 80px #071c1240}
+.fcModalHead{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;margin-bottom:18px}
+.fcModalHead small{color:#987d43;font-size:9px;font-weight:800;letter-spacing:.14em}
+.fcModalHead h3{margin:6px 0 0;color:#1b432f;font-size:19px}
+.fcModalForm{display:grid;gap:13px}
+.fcModalForm label{display:grid;gap:6px;color:#345541;font-size:11px;font-weight:700}
+.fcModalForm input{width:100%;padding:11px 12px;border:1px solid #dce5da;border-radius:8px;background:#fbfcfa;color:#234432;font:inherit;font-size:13px}
+.fcModalForm button{margin-top:4px;padding:12px;border:0;border-radius:8px;background:#1b5138;color:#fff;font-size:12px;font-weight:750;cursor:pointer}
+.fcModalForm button:disabled{opacity:.6;cursor:wait}
+@media(max-width:560px){.fcToolbar .fcSearch{flex-basis:100%;min-width:100%}.fcModal{padding:18px}}
