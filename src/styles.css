@@ -347,3 +347,9 @@ header h1{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:27px;fo
 .fcAiComposer button:disabled{opacity:.5;cursor:not-allowed}
 .fcAiComposerHint{padding:0 15px 11px;background:#fcfdfa;color:#98a197;font-size:9px}
 @media(max-width:560px){.fcAiNotice{display:grid;gap:4px}.fcAiChat{grid-template-rows:auto minmax(190px,280px) auto auto auto}.fcAiChatHead{align-items:flex-start;flex-direction:column}.fcAiComposer{padding:10px}.fcAiComposer button{min-width:64px}.fcAiQuickPrompts{padding:0 10px 10px}}
+
+
+.fcAiCitations,.fcAiHistorySources{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:12px;padding-top:10px;border-top:1px solid #e5ebe2}
+.fcAiCitations strong{flex:0 0 100%;color:#7d8a7d;font-size:9px;text-transform:uppercase;letter-spacing:.08em}
+.fcAiCitations a,.fcAiHistorySources a{max-width:100%;overflow-wrap:anywhere;color:#376b4a;font-size:10px;text-decoration:underline;text-underline-offset:2px}
+.fcAiHistorySources{justify-content:flex-start;color:#879487;font-size:9px}
