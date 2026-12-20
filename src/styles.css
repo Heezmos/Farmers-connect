@@ -101,3 +101,74 @@ header h1{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:27px;fo
 .authVisualFooter .endorsement{color:#e5cd8d;font-size:10px;font-weight:750;letter-spacing:.14em;text-transform:uppercase}
 .authVisualFooter .footerRule{height:18px;width:1px;background:#d9bb6966}
 @media(max-width:760px){.authVisual{display:none}}
+
+
+/* Farmers Connect — operational dashboard system */
+.fcDashboard{display:grid;gap:22px;color:#19392b}
+.dashWelcome{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding:4px 2px 8px}
+.dashEyebrow,.dashSectionTitle>div>span,.dashCardHead>div>span{display:block;color:#8a7440;font-size:9px;font-weight:800;letter-spacing:.17em}
+.dashWelcome h2{margin:8px 0 6px;font-size:30px;line-height:1.1;letter-spacing:-.045em;font-weight:700;color:#17382b}
+.dashWelcome p{margin:0;color:#68786f;font-size:13px}
+.dashDate{display:grid;gap:5px;text-align:right;padding:0 0 3px}
+.dashDate span{font-size:9px;font-weight:800;letter-spacing:.15em;color:#8b9a8e}
+.dashDate strong{font-size:12px;color:#345441;font-weight:650}
+.dashDate small{font-size:10px;color:#9aa59b}
+.dashSectionTitle{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:3px 1px -8px}
+.dashSectionTitle h3,.dashCardHead h3{margin:5px 0 0;font-size:17px;letter-spacing:-.025em;color:#1b3d2c}
+.dashTextButton{border:0;background:transparent;color:#42684e;font-size:11px;font-weight:700;cursor:pointer;padding:7px 0}
+.dashTextButton b{font-size:15px;margin-left:5px}
+.dashKpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:11px}
+.dashKpi{position:relative;display:flex;flex-direction:column;align-items:flex-start;min-height:120px;padding:17px 16px;border:1px solid #e3e9e1;border-radius:12px;background:#fff;text-align:left;cursor:pointer;transition:border-color .15s,transform .15s,box-shadow .15s}
+.dashKpi:hover{transform:translateY(-2px);border-color:#a9c0a9;box-shadow:0 8px 22px #17382b0b}
+.dashKpi>span{font-size:10px;font-weight:650;color:#6d7e72}
+.dashKpi strong{margin:11px 0 4px;font-size:29px;line-height:1;font-weight:700;letter-spacing:-.055em;color:#183d2b;font-variant-numeric:tabular-nums}
+.dashKpi small{font-size:10px;color:#97a197}
+.dashKpi i{position:absolute;right:13px;top:13px;color:#a7b4a8;font-style:normal;font-size:13px}
+.dashMainGrid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,.85fr);gap:14px}
+.dashLowerGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.dashCard{min-width:0;padding:21px 22px;border:1px solid #e3e9e1;border-radius:14px;background:#fff;box-shadow:0 3px 12px #17382b05}
+.dashCardHead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+.dashCardHead h3{font-size:16px}
+.dashLive{display:flex;align-items:center;gap:6px;color:#78917d;font-size:8px;font-weight:750;letter-spacing:.1em}
+.dashLive i{width:6px;height:6px;border-radius:50%;background:#70a27a}
+.pipelineSteps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.pipelineStep{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-width:0;padding:14px 12px;border:1px solid #e7ece5;border-radius:10px;background:#f8faf7;text-align:left;cursor:pointer}
+.pipelineStep:hover{background:#f0f5ee;border-color:#c8d7c8}
+.pipelineNo{font-size:8px;font-weight:800;letter-spacing:.1em;color:#9b8650}
+.pipelineStep strong{font-size:23px;line-height:1;color:#214a34}
+.pipelineStep small{font-size:10px;color:#65776a}
+.pipelineArrow{position:absolute;right:-10px;top:43%;z-index:1;width:18px;height:18px;display:grid;place-items:center;border-radius:50%;background:#fff;color:#9aa99c;font-size:12px}
+.dashHint{margin:13px 0 0;color:#8a978c;font-size:10px}
+.dashActionList{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dashActionList button{display:flex;align-items:center;gap:9px;min-width:0;padding:11px 10px;border:1px solid #e8ede7;border-radius:9px;background:#fbfcfa;color:#355441;text-align:left;cursor:pointer}
+.dashActionList button:hover{border-color:#c5d5c5;background:#f2f6f0}
+.dashActionList button>b{flex:0 0 23px;width:23px;height:23px;display:grid;place-items:center;border-radius:7px;background:#eaf1e8;color:#396447;font-size:14px}
+.dashActionList button span{flex:1;font-size:10px;font-weight:650;line-height:1.35}
+.dashActionList button i{font-style:normal;color:#9aa99c}
+.dashRows{display:grid}
+.dashRow{display:flex;align-items:center;gap:11px;padding:11px 0;border-top:1px solid #edf0eb}
+.dashRow:first-child{border-top:0;padding-top:0}
+.dashCropMark,.dashOrderMark,.dashFarmMark{flex:0 0 32px;width:32px;height:32px;display:grid;place-items:center;border-radius:9px;background:#edf3e9;color:#426d4a;font-size:15px}
+.dashOrderMark{background:#f3f0e5;color:#987a35}
+.dashFarmMark{background:#edf1ed;color:#567262}
+.dashRowText{display:grid;gap:4px;flex:1;min-width:0}
+.dashRowText strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#294a36;font-size:11px;font-weight:700}
+.dashRowText small{color:#8a978d;font-size:9px}
+.dashTag{flex:0 0 auto;padding:5px 7px;border-radius:5px;background:#f0f4ed;color:#69816b;font-size:7px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;max-width:105px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dashEmpty{display:grid;gap:7px;justify-items:start;padding:12px 0 3px}
+.dashEmpty strong{font-size:12px;color:#355441}
+.dashEmpty span,.dashMuted{font-size:10px;color:#89968b}
+.dashEmpty button{margin-top:3px;padding:7px 10px;border:1px solid #dce6da;border-radius:7px;background:#f7faf5;color:#3b6247;font-size:10px;font-weight:700;cursor:pointer}
+.dashBigNumber{font-size:34px;font-weight:750;letter-spacing:-.06em;color:#214a34}
+.dashBigNumber small{font-size:10px;font-weight:500;letter-spacing:0;color:#849187}
+.dashDemandList{display:grid;gap:0;margin-top:12px}
+.dashDemandList>div{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid #edf0eb}
+.dashDemandList strong{font-size:10px;color:#365541}
+.dashDemandList span{font-size:9px;color:#879489;text-align:right}
+.dashFooterNote{display:flex;justify-content:space-between;gap:10px;padding:4px 2px 0;color:#9aa69b;font-size:9px}
+.dashFooterNote span:first-child{font-weight:800;letter-spacing:.13em;color:#8b9a8d}
+.dashLoading{padding:50px 20px;text-align:center;border:1px solid #e4eae2;border-radius:14px;background:#fff;color:#7a8a7d;font-size:12px}
+.dashDataNote{padding:10px 13px;border:1px solid #eadfbe;border-radius:8px;background:#fbf8ed;color:#816d37;font-size:10px}
+@media(max-width:1200px){.dashKpis{grid-template-columns:repeat(3,minmax(0,1fr))}.dashMainGrid{grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr)}}
+@media(max-width:900px){.dashMainGrid,.dashLowerGrid{grid-template-columns:1fr}.dashWelcome{align-items:flex-start}.dashDate{padding-top:5px}}
+@media(max-width:560px){.fcDashboard{gap:15px}.dashWelcome{display:grid;gap:13px}.dashWelcome h2{font-size:25px}.dashDate{text-align:left}.dashKpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.dashKpi{min-height:105px;padding:13px}.dashKpi strong{font-size:25px}.dashCard{padding:17px 15px}.pipelineSteps{grid-template-columns:repeat(2,minmax(0,1fr))}.pipelineArrow{display:none}.dashActionList{grid-template-columns:1fr 1fr}.dashCardHead{align-items:flex-start}.dashDemandList>div{display:grid;gap:4px}.dashDemandList span{text-align:left}.dashFooterNote{display:grid;gap:4px}}
