@@ -274,3 +274,15 @@ header h1{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:27px;fo
 .fcModalForm button{margin-top:4px;padding:12px;border:0;border-radius:8px;background:#1b5138;color:#fff;font-size:12px;font-weight:750;cursor:pointer}
 .fcModalForm button:disabled{opacity:.6;cursor:wait}
 @media(max-width:560px){.fcToolbar .fcSearch{flex-basis:100%;min-width:100%}.fcModal{padding:18px}}
+
+.fcRecordForm{padding:18px;background:#fff;border:1px solid #e1e9df;border-radius:12px}
+.fcFormHeading{grid-column:1/-1;display:grid;gap:4px;padding-bottom:4px}
+.fcFormHeading strong{color:#214430;font-size:14px}
+.fcFormHeading span{color:#89968b;font-size:10px}
+.fcRecordForm .fcFormActions{grid-column:1/-1;display:flex;align-items:center;gap:9px}
+.fcRecordForm .fcFormActions button{min-width:105px}
+.fcRecordActions{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px solid #edf0eb}
+.fcRecordActions button{padding:7px 10px;border-radius:7px;font-size:10px;font-weight:700;cursor:pointer}
+.fcDangerButton{border:1px solid #ead8d3!important;background:#fff!important;color:#9a5549!important}
+.fcRecordActions span{color:#8a655b;font-size:10px}
+@media(max-width:560px){.fcRecordForm{padding:14px}.fcRecordForm .fcFormActions{grid-column:1;flex-wrap:wrap}}
