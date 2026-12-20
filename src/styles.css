@@ -172,3 +172,14 @@ header h1{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:27px;fo
 @media(max-width:1200px){.dashKpis{grid-template-columns:repeat(3,minmax(0,1fr))}.dashMainGrid{grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr)}}
 @media(max-width:900px){.dashMainGrid,.dashLowerGrid{grid-template-columns:1fr}.dashWelcome{align-items:flex-start}.dashDate{padding-top:5px}}
 @media(max-width:560px){.fcDashboard{gap:15px}.dashWelcome{display:grid;gap:13px}.dashWelcome h2{font-size:25px}.dashDate{text-align:left}.dashKpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.dashKpi{min-height:105px;padding:13px}.dashKpi strong{font-size:25px}.dashCard{padding:17px 15px}.pipelineSteps{grid-template-columns:repeat(2,minmax(0,1fr))}.pipelineArrow{display:none}.dashActionList{grid-template-columns:1fr 1fr}.dashCardHead{align-items:flex-start}.dashDemandList>div{display:grid;gap:4px}.dashDemandList span{text-align:left}.dashFooterNote{display:grid;gap:4px}}
+
+/* Farmers Connect brand mark and parent-company footer */
+.brand img{width:54px;height:54px;object-fit:contain;border-radius:0;background:transparent}
+.authBrandSeal img{background:transparent!important;padding:0!important;box-shadow:none!important;border-radius:0!important;object-fit:contain}
+.authMobileBrand img{object-fit:contain;background:transparent}
+.fcBrandFooter{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:34px;padding:17px 2px 4px;border-top:1px solid #dfe7dd;color:#78877b;font-size:11px}
+.fcFooterBrand{display:flex;align-items:center;gap:9px;color:#31543c;font-weight:750;letter-spacing:.02em}
+.fcFooterBrand img{width:25px;height:25px;object-fit:contain}
+.fcFooterCredit{color:#89958b;text-align:right}
+.fcFooterCredit strong{color:#496b50;font-weight:700}
+@media(max-width:560px){.fcBrandFooter{align-items:flex-start;flex-direction:column;gap:8px;padding-top:14px}.fcFooterCredit{text-align:left}}
