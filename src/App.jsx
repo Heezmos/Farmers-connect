@@ -87,7 +87,11 @@ function FarmersConnectAI({orgId}){
  useEffect(()=>{loadHistory()},[orgId]);
  async function ask(e){e.preventDefault();if(!q.trim()||busy)return;setBusy(true);setMsg("");const question=q.trim();try{
   const{data,error}=await supabase.functions.invoke("farmers-connect-ai",{body:{question,organization_id:orgId}});
-  if(error)throw new Error(data?.error||error.message||"Gemini could not answer this question.");
+  if(error){
+   let detail=data?.error;
+   try{const response=error.context;if(!detail&&response?.clone){const body=await response.clone().json();detail=body?.error||body?.message}}catch{}
+   throw new Error(detail||error.message||"Gemini could not answer this question.");
+  }
   if(data?.error)throw new Error(data.error);
   if(!data?.answer)throw new Error("Gemini returned no answer. Please try again.");
   const links=Array.isArray(data.citations)?data.citations:[];
