@@ -95,21 +95,21 @@ function FarmersConnectAI({orgId}){
   if(data?.error)throw new Error(data.error);
   if(!data?.answer)throw new Error("The AI service returned no answer. Please try again.");
   const links=Array.isArray(data.citations)?data.citations:[];
-  setAnswer(data.answer);setCitations(links);setSource("Groq · "+(data.model||"AI model")+(links.length?" · external sources":" · workspace context"));
+  setAnswer(data.answer);setCitations(links);setSource("Google Gemini · "+(data.model||"AI model")+(links.length?" · external sources":" · workspace context"));
   const user=(await supabase.auth.getUser()).data.user;
-  const saved=await supabase.from("fc_ai_interactions").insert({organization_id:orgId,user_id:user?.id,question,answer:data.answer,context_snapshot:{provider:data.provider||"Groq",model:data.model||"openai/gpt-oss-120b",citations:links,workspace_generated_at:data.workspaceGeneratedAt}});
+  const saved=await supabase.from("fc_ai_interactions").insert({organization_id:orgId,user_id:user?.id,question,answer:data.answer,context_snapshot:{provider:data.provider||"Google Gemini",model:data.model||"gemini-3.5-flash-lite",citations:links,workspace_generated_at:data.workspaceGeneratedAt}});
   if(saved.error)setMsg("Answer generated, but history could not be saved: "+saved.error.message);else await loadHistory();
   setQ("");
  }catch(error){setMsg(error.message||"The AI service is temporarily unavailable.")}finally{setBusy(false)}}
  return <section className="workspace fcModule fcAiWorkspace">
-  <div className="sectionHead"><div><small>AGRICULTURAL INTELLIGENCE</small><h2>Farmers Connect AI</h2><p>Ask agricultural, farm management and market questions. Ask agricultural, farm management and market questions using Groq and your organization's recorded data.</p></div><button className="fcQuietButton" onClick={loadHistory}>Refresh history</button></div>
-  <div className="fcAiNotice"><strong>Powered by Groq</strong><span>Answers combine Groq's AI model with your Farmers Connect workspace records. Live web research and verified external citations are not currently enabled. Always verify high-risk farm, veterinary and chemical decisions with a qualified local professional.</span></div>
+  <div className="sectionHead"><div><small>AGRICULTURAL INTELLIGENCE</small><h2>Farmers Connect AI</h2><p>Ask agricultural, farm management and market questions. Ask agricultural, farm management and market questions using Google Gemini and your organization's recorded data.</p></div><button className="fcQuietButton" onClick={loadHistory}>Refresh history</button></div>
+  <div className="fcAiNotice"><strong>Powered by Google Gemini</strong><span>Answers combine Google Gemini with your Farmers Connect workspace records. Live web research and verified external citations are not currently enabled. Always verify high-risk farm, veterinary and chemical decisions with a qualified local professional.</span></div>
   {msg&&<div className="notice" role="status">{msg}</div>}
   <div className="fcAiChat">
-   <div className="fcAiChatHead"><div><strong>Farmers Connect assistant</strong><small>Groq intelligence · workspace-aware answers</small></div><span className="fcAiLive"><i/> GROQ READY</span></div>
+   <div className="fcAiChatHead"><div><strong>Farmers Connect assistant</strong><small>Gemini intelligence · workspace-aware answers</small></div><span className="fcAiLive"><i/> GEMINI READY</span></div>
    <div className="fcAiConversation" aria-live="polite">
     {!answer&&!busy?<div className="fcAiWelcome"><span className="fcAiAvatar">FC</span><div><strong>What would you like help with?</strong><p>Ask about crop production, pests, soil, harvest planning, markets or your recorded farm activity.</p></div></div>:null}
-    {busy&&<div className="fcAiThinking">Groq is reviewing your workspace records and preparing an answer…</div>}
+    {busy&&<div className="fcAiThinking">Gemini is reviewing your workspace records and preparing an answer…</div>}
     {answer&&<article className="fcAiMessage"><div className="fcAiAvatar">FC</div><div className="fcAiMessageBody"><small>{source}</small><p>{answer}</p>{citations.length>0&&<div className="fcAiCitations"><strong>Sources</strong>{citations.map((c,i)=><a key={c.url||i} href={c.url} target="_blank" rel="noreferrer">{c.title||c.url}</a>)}</div>}</div></article>}
    </div>
    <div className="fcAiQuickPrompts"><button type="button" onClick={()=>setQ("What are the best practices for growing rice in Sierra Leone?")}>Rice production</button><button type="button" onClick={()=>setQ("How can I identify and manage common cassava pests and diseases?")}>Crop protection</button><button type="button" onClick={()=>setQ("Summarize our upcoming harvests and open buyer demand.")}>My farm records</button></div>
